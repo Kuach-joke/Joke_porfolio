@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kuach's Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <img
+        src="Assets/Joke.Latjor.png"
+        alt="Brand's official-logo"
+        width="240px"
+        height="110px"
+      />
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="projects.html" class="active">PROJECTS</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+      <a
+        href="/Users/admin/Downloads/Resume-Kuach-2.pdf"
+        class="resume-btn"
+        download
+        >DOWNLOAD RESUME</a
+      >
+    </nav>
+    <header class="colorful-bg animated-slide-down">
+      <h1>PROJECTS' LIST</h1>
+    </header>
+    <main>
+      <section class="projects-gallery animated-fade-in">
+        <h2>SAMPLE WORK</h2>
+        <div class="gallery">
+          <div class="project-card">
+            <img
+              src="Assets/Screenshot 2025-08-29 at 08.57.51.png"
+              alt="Personal Portfolio"
+              class="gallery-img"
+              data-img="assets/project1.jpg"
+            />
+            <h3>Interactive Portfolio</h3>
+            <p>
+              My personal site showcasing my work, skills, and contact info.
+              Built with HTML, CSS, and JavaScript.
+            </p>
+            <a
+              href="https://kuach-joke.github.io/My-simpleporfolio/"
+              target="_blank"
+              >View on GitHub</a
+            >
+          </div>
+          <div class="project-card">
+            <img
+              src="assets/project2.jpg"
+              alt="Project 2"
+              class="gallery-img"
+              data-img="assets/project2.jpg"
+            />
+            <h3>Task Tracker App</h3>
+            <p>
+              A colorful and simple task tracker web app. Responsive, fast, and
+              fun to use!
+            </p>
+            <a href="https://github.com/stillwizzo/task-tracker" target="_blank"
+              >View on GitHub</a
+            >
+          </div>
+          <!-- Add more project cards as desired -->
+        </div>
+      </section>
+    </main>
+    <div id="lightbox" class="lightbox">
+      <span class="close">&times;</span>
+      <img
+        class="lightbox-content"
+        id="lightbox-img"
+        src=""
+        alt="Project Preview"
+      />
+    </div>
+    <footer>&copy; 2025 JOKE LATJOR &copy;</footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

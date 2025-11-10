@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kuach's Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav>
+      <img
+        src="Assets/Joke.Latjor.png"
+        alt="Brand's official-logo"
+        width="240px"
+        height="110px"
+      />
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="projects.html">PROJECTS</a></li>
+        <li><a href="contact.html" class="active">CONTACT</a></li>
+      </ul>
+      <a
+        href="/Users/admin/Downloads/Resume-Kuach-2.pdf"
+        class="resume-btn"
+        download
+        >DOWNLOAD RESUME</a
+      >
+    </nav>
+    <header class="colorful-bg animated-slide-down">
+      <h1>CONTACT ME</h1>
+    </header>
+    <main>
+      <section class="contact-section animated-fade-in">
+        <h2>LET'S LINK UP</h2>
+        <form
+          id="contact-form"
+          name="sentMessage"
+          action="https://formspree.io/f/xqaberpq"
+          method="POST"
+        >
+          <label>
+            First Name:
+            <input
+              class="form-control"
+              type="text"
+              name="fname"
+              id="First name"
+              required=""
+              placeholder="First Name"
+            />
+            <span class="error" id="fname-error"></span>
+          </label>
+          <label>
+            Last Name:
+            <input
+              class="form-control"
+              type="text"
+              name="lname"
+              id="Last name"
+              required=""
+              placeholder="Last Name"
+            />
+            <span class="error" id="lname-error"></span>
+          </label>
+          <label>
+            Email Address:
+            <input
+              class="form-control"
+              type="email"
+              name="email"
+              id="Email Address"
+              required=""
+              placeholder="Email Address"
+            />
+            <span class="error" id="email-error"></span>
+          </label>
+          <label>
+            Message Info:
+            <textarea
+              class="form-control"
+              name="message"
+              id="Message"
+              required=""
+              placeholder="Message info"
+            ></textarea>
+            <span class="error" id="message-error"></span>
+          </label>
+
+          <div id="success"></div>
+
+          <button id="sendMessageButton" type="submit">Send</button>
+
+          <div
+            class="form-confirmation"
+            id="form-confirmation"
+            style="display: none"
+          >
+            Thank you! Your message has been successfully sent!!
+          </div>
+        </form>
+        <p>
+          "FOR MORE INFO" EMAIL ME DIRECTLY:
+          <a href="wizzojoke@gmail.com">wizzojoke@gmail.com</a>
+        </p>
+      </section>
+    </main>
+    <footer>&copy; 2025 JOKE LATJOR &copy;</footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>
